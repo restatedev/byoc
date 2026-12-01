@@ -1,0 +1,8 @@
+# Changes to these paths need a review from cloud-operations, enforced by the ruleset on main.
+# Last matching rule wins.
+
+# Workflows, including the ones that assume AWS roles and publish to npm
+/.github/               @restatedev/cloud-operations
+
+# Publishing script and the trust policy of the production upload role
+/artifacts/             @restatedev/cloud-operations
